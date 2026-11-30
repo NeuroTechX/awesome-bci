@@ -102,6 +102,7 @@ These applications help you design BCI experiments, run them, collect data, and 
 
 ### Mobile Apps
 
+* [EEG TraceLab](https://www.eegtracelab.com) - Review EDF, BDF and Muse CSV recordings on iPhone, or free in the browser at eegtracelab.com/reviewer; files stay on the device.
 * MindMonitor: [iOS App Store](https://apps.apple.com/ca/app/mind-monitor/id988527143), [Google Play Store](https://play.google.com/store/apps/details?id=com.sonicPenguins.museMonitor)
 * NeuroSky Android SDK: [Google Play Store](https://github.com/pwittchen/neurosky-android-sdk)
 * EEG-101 (Now-deprecated): [Google Play Store](https://github.com/NeuroTechX/eeg-101)
