@@ -64,6 +64,7 @@ These applications help you design BCI experiments, run them, collect data, and 
 * [PsychoPy Builder](https://www.psychopy.org/builder/): PsychoPy is an open-source application for creating experiments in neuroscience, psychology, and psychophysics.
 * [PsychToolBox](http://psychtoolbox.org/): Psychophysics Toolbox Version 3 (PTB-3) is a free set of Matlab and GNU Octave functions for vision and neuroscience research.
 * [VibeMyExpt](https://vibemyexpt.com/): Browser-based platform for building jsPsych experiments, with AI-assisted, editable code, that sends event markers to EEG, fNIRS and eye-tracking recordings through Lab Streaming Layer or USB TTL trigger boxes. Has a free plan.
+* [EGNS](https://github.com/gavrasd/electrograph-neurosky): Windows app for recording and reviewing EEG data from the NeuroSky MindWave Mobile 2, with artifact detection, spectral analysis, and optional synchronized webcam video.
 
 ### Matlab Toolboxes
 
