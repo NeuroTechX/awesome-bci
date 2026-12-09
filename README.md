@@ -249,6 +249,7 @@ These devices combine different type of sensors to measure or influence brain ac
 * [PhysioNet](https://physionet.org/)
 * [National Sleep Research Resource](https://sleepdata.org/): A large collection of sleep data. Supported by the Sleep Research Society (SRS).
 * [Temple University EEG Corpora](https://isip.piconepress.com/projects/): various datasets including health, epilepsy, artifactual, etc.
+* [BIDS-Eye](https://bidseye.xyz) - Plain-language search across OpenNeuro's EEG, MEG, iEEG and fNIRS datasets, with filters for task, participant age and diagnosis. Free, no sign-in.
 
 ## Tutorials and Project Ideas
 
