@@ -245,6 +245,7 @@ These devices combine different type of sensors to measure or influence brain ac
 * [MindBigData MNIST of Brain Digits](https://mindbigdata.com/opendb/index.html)
 * [MindBigData ImageNet of The Brain](https://mindbigdata.com/opendb/imagenet.html)
 * [meagmohit's List of EEG Datasets](https://github.com/meagmohit/EEG-Datasets)
+* [Awesome Intracortical BCI](https://github.com/cabibbz/awesome-intracortical-bci) - Public datasets, benchmarks and decoder code for implanted BCIs (Utah arrays, ECoG, sEEG), mostly BrainGate releases on Dryad and DANDI.
 * [OpenNeuro](https://openneuro.org/)
 * [PhysioNet](https://physionet.org/)
 * [National Sleep Research Resource](https://sleepdata.org/): A large collection of sleep data. Supported by the Sleep Research Society (SRS).
