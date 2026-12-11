@@ -380,6 +380,7 @@ These devices combine different type of sensors to measure or influence brain ac
 * [Augment Human Cognition by optimizing cortical oscillations](https://pmc.ncbi.nlm.nih.gov/articles/PMC4072086/)
 * [Open Neuroscience](https://open-neuroscience.com/) - a user-driven database of Open Source/Science projects related to Neurosciences
 * [Awesome-BCI-Reviews](https://github.com/okbalefthanded/awesome-bci-reviews) - Curated list of Brain-Computer Interface peer-reviewd published reviews and surveys ordered by year of publication.
+* [Awesome Intracortical BCI](https://github.com/cabibbz/awesome-intracortical-bci) - Public datasets, benchmarks and decoder code for implanted BCIs (Utah arrays, ECoG, sEEG), mostly BrainGate releases on Dryad and DANDI.
 
 ## Contributing
 
