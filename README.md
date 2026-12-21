@@ -60,6 +60,7 @@ These applications help you design BCI experiments, run them, collect data, and 
 * [edfcore](https://github.com/tayal-sarthak/edfcore): Zero-dependency TypeScript library for reading EDF-family biosignal recordings in browser and Node.js applications.
 * [EventIDE](https://www.okazolab.nl/): EventIDE is a software platform for designing and running multimodal experiments, with an IDE.
 * [NeuroPype](https://www.neuropype.io/): platform for real-time brain-computer interfacing (BCI), neuroimaging, and neural signal processing, which supports a range of biosignal modalities including EEG, fNIRS, ExG, etc.
+* [NeuroRelay](https://github.com/nazeeh111/NeuroRelay): Streaming neural movement decoding across recording sessions with causal replay, calibration accounting, and an inspectable decision trace.
 * [MNE](https://mne.tools/stable/install/mne_tools_suite.html): MNE-Python is an open-source Python module for processing, analysis, and visualization of functional neuroimaging data (EEG, MEG, sEEG, ECoG, and fNIRS). The tools suite includes interoperable packages in Python, MATLAB, C++, etc., which operate in GUI, CLI, or API.
 * [PsychoPy Builder](https://www.psychopy.org/builder/): PsychoPy is an open-source application for creating experiments in neuroscience, psychology, and psychophysics.
 * [PsychToolBox](http://psychtoolbox.org/): Psychophysics Toolbox Version 3 (PTB-3) is a free set of Matlab and GNU Octave functions for vision and neuroscience research.
