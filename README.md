@@ -83,6 +83,7 @@ These applications help you design BCI experiments, run them, collect data, and 
 * [Pyff](https://github.com/bbci/pyff)
 * [Mushu](https://github.com/bbci/mushu)
 * [Wyrm](https://github.com/bbci/wyrm)
+* [EEGKit](https://github.com/Amirzamani1l/eegkit) - Open-source Python toolkit for EEG motor-imagery classification with CSP+LDA and EEGNet, PSD visualization, and an interactive Pygame demo using the PhysioNet dataset.
 * [EEGrunt](https://github.com/curiositry/EEGrunt)
 * [Cloudbrain](http://getcloudbrain.com/)
 * [MNE-Python](https://github.com/mne-tools/mne-python)
